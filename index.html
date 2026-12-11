@@ -114,7 +114,7 @@
           </p>
         </div>
         <ul class="facts reveal">
-          <li class="card fact"><strong>11</strong><span data-es="proyectos personales completos" data-en="complete personal projects">proyectos personales completos</span></li>
+          <li class="card fact"><strong>12</strong><span data-es="proyectos personales completos" data-en="complete personal projects">proyectos personales completos</span></li>
           <li class="card fact"><strong>420+</strong><span data-es="tests automáticos en mis proyectos" data-en="automated tests across my projects">tests automáticos en mis proyectos</span></li>
           <li class="card fact"><strong>3</strong><span data-es="certificaciones cloud (Azure y AWS)" data-en="cloud certifications (Azure &amp; AWS)">certificaciones cloud (Azure y AWS)</span></li>
           <li class="card fact"><strong>3</strong><span data-es="stacks de backend: .NET, Python y Elixir" data-en="backend stacks: .NET, Python &amp; Elixir">stacks de backend: .NET, Python y Elixir</span></li>
@@ -134,14 +134,54 @@
         <button type="button" class="filter active" data-filter="all" aria-pressed="true" data-es="Todos" data-en="All">Todos</button>
         <button type="button" class="filter" data-filter="backend" aria-pressed="false">Backend</button>
         <button type="button" class="filter" data-filter="cloud" aria-pressed="false" data-es="Cloud y DevOps" data-en="Cloud &amp; DevOps">Cloud y DevOps</button>
+        <button type="button" class="filter" data-filter="frontend" aria-pressed="false">Frontend</button>
         <button type="button" class="filter" data-filter="fullstack" aria-pressed="false">Full-stack</button>
         <button type="button" class="filter" data-filter="ia" aria-pressed="false" data-es="IA" data-en="AI">IA</button>
       </div>
 
       <!-- ===== Destacados ===== -->
 
+      <!-- Moncayo Outdoor -->
+      <article class="project reveal" data-cat="frontend fullstack">
+        <button class="project-media" type="button" data-gallery="moncayo" aria-label="Ver capturas de Moncayo Outdoor">
+          <img src="img/proyectos/moncayo-portada.webp" alt="Portada de la tienda Moncayo Outdoor: alpinista subiendo una cresta nevada" loading="lazy" width="800" height="500">
+          <span class="media-badge" data-es="Ver 7 capturas" data-en="View 7 screenshots">Ver 7 capturas</span>
+        </button>
+        <div class="project-body">
+          <p class="project-kicker" data-es="Proyecto destacado · Frontend · Diseño gráfico" data-en="Featured project · Frontend · Graphic design">Proyecto destacado · Frontend · Diseño gráfico</p>
+          <h3 data-es="Moncayo Outdoor · Tienda de material de montaña" data-en="Moncayo Outdoor · Mountain gear store">Moncayo Outdoor · Tienda de material de montaña</h3>
+          <p data-es="Tienda online de una marca ficticia de montaña, inspirada en las grandes marcas outdoor. Diseño la identidad, la dirección de arte y la interfaz, y la programo con Next.js sobre la API de mi proyecto NexusCommerce."
+             data-en="Online store for a fictional mountain brand, inspired by the big outdoor labels. I designed the identity, art direction and interface, and built it with Next.js on top of the API of my NexusCommerce project.">
+            Tienda online de una marca ficticia de montaña, inspirada en las grandes marcas outdoor. Diseño la identidad, la dirección de arte y la interfaz, y la programo con Next.js sobre la API de mi proyecto NexusCommerce.
+          </p>
+          <ul class="highlights">
+            <li data-es="<strong>Next.js 16 + React 19</strong> con Partial Prerendering y caché de componentes: páginas estáticas que se completan con datos frescos."
+                data-en="<strong>Next.js 16 + React 19</strong> with Partial Prerendering and component caching: static pages filled in with fresh data."><strong>Next.js 16 + React 19</strong> con Partial Prerendering y caché de componentes: páginas estáticas que se completan con datos frescos.</li>
+            <li data-es="Catálogo con <strong>filtros en la URL</strong> (sección, categoría, talla, color, precio), secciones de hombre y mujer, ficha con galería y <strong>carrito</strong> con Zustand."
+                data-en="Catalogue with <strong>URL-based filters</strong> (section, category, size, colour, price), men's and women's sections, product page with gallery and a Zustand <strong>cart</strong>.">Catálogo con <strong>filtros en la URL</strong> (sección, categoría, talla, color, precio), secciones de hombre y mujer, ficha con galería y <strong>carrito</strong> con Zustand.</li>
+            <li data-es="<strong>Sistema de diseño propio</strong> en Tailwind CSS 4: paleta, tipografías y animaciones de la marca; dirección de arte de las fotos de campaña y de producto."
+                data-en="<strong>Custom design system</strong> in Tailwind CSS 4: brand palette, typography and animations; art direction for the campaign and product photos."><strong>Sistema de diseño propio</strong> en Tailwind CSS 4: paleta, tipografías y animaciones de la marca; dirección de arte de las fotos de campaña y de producto.</li>
+            <li data-es="Conectada a la <strong>API de NexusCommerce</strong> (búsqueda paginada, filtros y productos por slug); con <strong>modo demo</strong> si la API no responde."
+                data-en="Connected to the <strong>NexusCommerce API</strong> (paginated search, filters and products by slug), with a <strong>demo mode</strong> if the API is down.">Conectada a la <strong>API de NexusCommerce</strong> (búsqueda paginada, filtros y productos por slug); con <strong>modo demo</strong> si la API no responde.</li>
+          </ul>
+          <div class="stats">
+            <span><strong>31</strong> <span data-es="productos" data-en="products">productos</span></span>
+            <span><strong>CI</strong> GitHub Actions</span>
+            <span><strong>Vercel</strong></span>
+          </div>
+          <ul class="tags" aria-label="Tecnologías">
+            <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Tailwind CSS 4</li><li>Zustand</li><li>Vitest</li><li>Vercel</li><li>Illustrator</li><li>Photoshop</li>
+          </ul>
+          <div class="project-actions">
+            <a class="btn btn-sm" href="https://moncayo-outdoor.vercel.app" target="_blank" rel="noopener" data-es="Ver web" data-en="Live site">Ver web</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/hectormac35/moncayo-outdoor" target="_blank" rel="noopener" data-es="Ver código" data-en="View code">Ver código</a>
+            <button class="btn btn-sm btn-outline" type="button" data-gallery="moncayo" data-es="Ver capturas" data-en="Screenshots">Ver capturas</button>
+          </div>
+        </div>
+      </article>
+
       <!-- NexusCommerce -->
-      <article class="project reveal" data-cat="backend cloud">
+      <article class="project project-alt reveal" data-cat="backend cloud">
         <button class="project-media" type="button" data-gallery="nexus" aria-label="Ver imágenes de NexusCommerce">
           <img src="img/proyectos/nexus-portada.webp" alt="Panel de administración de NexusCommerce" loading="lazy" width="800" height="496">
           <span class="media-badge" data-es="Ver 9 imágenes" data-en="View 9 images">Ver 9 imágenes</span>
@@ -181,7 +221,7 @@
       </article>
 
       <!-- Onboarding (Phoenix) -->
-      <article class="project project-alt reveal" data-cat="backend fullstack">
+      <article class="project reveal" data-cat="backend fullstack">
         <button class="project-media" type="button" data-gallery="onboarding" aria-label="Ver capturas de Bienvenida">
           <img src="img/proyectos/onboarding-portada.webp" alt="Panel de RR. HH. de la aplicación de onboarding" loading="lazy" width="800" height="496">
           <span class="media-badge" data-es="Ver 9 capturas" data-en="View 9 screenshots">Ver 9 capturas</span>
@@ -221,7 +261,7 @@
       </article>
 
       <!-- CloudForge -->
-      <article class="project reveal" data-cat="cloud backend">
+      <article class="project project-alt reveal" data-cat="cloud backend">
         <button class="project-media" type="button" data-gallery="cloudforge" aria-label="Ver imágenes de CloudForge">
           <img src="img/proyectos/cloudforge-portada.webp" alt="Portada de CloudForge: API de despliegues con .NET 10, Terraform y Azure" loading="lazy" width="800" height="496">
           <span class="media-badge" data-es="Ver 5 imágenes" data-en="View 5 images">Ver 5 imágenes</span>
@@ -259,7 +299,7 @@
       </article>
 
       <!-- Ausencias (Phoenix) -->
-      <article class="project project-alt reveal" data-cat="backend fullstack">
+      <article class="project reveal" data-cat="backend fullstack">
         <button class="project-media" type="button" data-gallery="ausencias" aria-label="Ver capturas de Ausencias">
           <img src="img/proyectos/ausencias-portada.webp" alt="Panel del responsable en el gestor de ausencias" loading="lazy" width="800" height="496">
           <span class="media-badge" data-es="Ver 6 capturas" data-en="View 6 screenshots">Ver 6 capturas</span>
@@ -297,7 +337,7 @@
       </article>
 
       <!-- Acortador de URLs -->
-      <article class="project reveal" data-cat="fullstack">
+      <article class="project project-alt reveal" data-cat="fullstack">
         <button class="project-media" type="button" data-gallery="acortador" aria-label="Ver capturas del acortador de URLs">
           <img src="img/proyectos/acortador-portada.webp" alt="Panel Mis enlaces del acortador de URLs" loading="lazy" width="800" height="496">
           <span class="media-badge" data-es="Ver 6 capturas" data-en="View 6 screenshots">Ver 6 capturas</span>
@@ -337,7 +377,7 @@
       </article>
 
       <!-- Seguridad y resiliencia -->
-      <article class="project project-alt reveal" data-cat="cloud">
+      <article class="project reveal" data-cat="cloud">
         <button class="project-media" type="button" data-gallery="seguridad" aria-label="Ver capturas de Seguridad y resiliencia">
           <img src="img/proyectos/seguridad-portada.webp" alt="Dashboard de Grafana durante un incidente: fuerza bruta y errores 5xx en /datos" loading="lazy" width="800" height="364">
           <span class="media-badge" data-es="Ver 6 capturas" data-en="View 6 screenshots">Ver 6 capturas</span>
@@ -377,7 +417,7 @@
       </article>
 
       <!-- GitOps Compose Controller -->
-      <article class="project reveal" data-cat="cloud backend">
+      <article class="project project-alt reveal" data-cat="cloud backend">
         <button class="project-media" type="button" data-gallery="gitops" aria-label="Ver capturas de GitOps Compose Controller">
           <img src="img/proyectos/gitops-portada.webp" alt="Salida real de make demo: cambio por commit, deriva corregida y rollback" loading="lazy" width="800" height="496">
           <span class="media-badge" data-es="Ver 3 imágenes" data-en="View 3 images">Ver 3 imágenes</span>
@@ -414,7 +454,7 @@
         </div>
       </article>
 
-      <article class="project project-alt reveal" data-cat="cloud backend">
+      <article class="project reveal" data-cat="cloud backend">
         <button class="project-media" type="button" data-gallery="vault" aria-label="Ver imágenes del proyecto Vault">
           <img src="img/proyectos/vault-portada.webp" alt="Secretos que caducan solos: credenciales dinámicas con HashiCorp Vault" loading="lazy" width="800" height="496">
           <span class="media-badge" data-es="Ver 3 imágenes" data-en="View 3 images">Ver 3 imágenes</span>
@@ -452,7 +492,7 @@
       </article>
 
       <!-- Service Monitor -->
-      <article class="project reveal" data-cat="cloud fullstack">
+      <article class="project project-alt reveal" data-cat="cloud fullstack">
         <button class="project-media" type="button" data-gallery="svcmon" aria-label="Ver imágenes de Service Monitor">
           <img src="img/proyectos/svcmon-portada.webp" alt="Service Monitor: panel de monitorización de servicios HTTP" loading="lazy" width="800" height="496">
           <span class="media-badge" data-es="Ver 7 imágenes" data-en="View 7 images">Ver 7 imágenes</span>
@@ -579,7 +619,11 @@
         </div>
         <div class="card skill-group reveal">
           <h3 data-es="Frontend" data-en="Frontend">Frontend</h3>
-          <ul class="tags"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Phoenix LiveView</li><li>Tailwind CSS</li><li>HTML · CSS · JavaScript</li></ul>
+          <ul class="tags"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Phoenix LiveView</li><li>Tailwind CSS</li><li>Zustand</li><li>HTML · CSS · JavaScript</li></ul>
+        </div>
+        <div class="card skill-group reveal">
+          <h3 data-es="Diseño gráfico" data-en="Graphic design">Diseño gráfico</h3>
+          <ul class="tags"><li>Photoshop</li><li>Illustrator</li><li data-es="Identidad de marca" data-en="Brand identity">Identidad de marca</li><li data-es="Dirección de arte" data-en="Art direction">Dirección de arte</li><li data-es="Diseño de interfaces" data-en="UI design">Diseño de interfaces</li><li data-es="Ilustración" data-en="Illustration">Ilustración</li></ul>
         </div>
         <div class="card skill-group reveal">
           <h3 data-es="Datos y mensajería" data-en="Data &amp; messaging">Datos y mensajería</h3>

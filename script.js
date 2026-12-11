@@ -94,6 +94,15 @@
 
   /* ---------- Visor de capturas ---------- */
   const galleries = {
+    moncayo: [
+      ['moncayo-portada', 'Portada a pantalla completa con animaciones de entrada', 'Full-screen hero with entrance animations'],
+      ['moncayo-secciones', 'Secciones de hombre y mujer con fotografía de campaña', 'Men\'s and women\'s sections with campaign photography'],
+      ['moncayo-catalogo', 'Catálogo con filtros que viven en la URL', 'Catalogue with filters kept in the URL'],
+      ['moncayo-ficha', 'Ficha de producto: galería, color y talla', 'Product page: gallery, colour and size'],
+      ['moncayo-carrito', 'Carrito lateral con subtotal', 'Slide-out cart with subtotal'],
+      ['moncayo-404', 'Página 404 con la dirección de arte de la marca', '404 page with the brand\'s art direction'],
+      ['moncayo-movil', 'Vista en el móvil', 'Mobile view']
+    ],
     onboarding: [
       ['onboarding-panel', 'Panel de RR. HH.: progreso de cada incorporación, documentos por revisar y quién está conectado', 'HR dashboard: progress of each onboarding, documents to review and who is online'],
       ['onboarding-avisos', 'Campana de avisos en tiempo real', 'Real-time notification bell'],
