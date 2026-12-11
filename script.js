@@ -96,6 +96,8 @@
   const galleries = {
     moncayo: [
       ['moncayo-portada', 'Portada a pantalla completa con animaciones de entrada', 'Full-screen hero with entrance animations'],
+      ['moncayo-capas', 'Escena por capas: el titular sube desde detrás de la cordillera al hacer scroll', 'Layered scene: the headline rises from behind the mountains as you scroll'],
+      ['moncayo-franja', 'Novedades: la franja avanza en horizontal mientras bajas', 'New arrivals: the strip moves sideways as you scroll down'],
       ['moncayo-secciones', 'Secciones de hombre y mujer con fotografía de campaña', 'Men\'s and women\'s sections with campaign photography'],
       ['moncayo-catalogo', 'Catálogo con filtros que viven en la URL', 'Catalogue with filters kept in the URL'],
       ['moncayo-ficha', 'Ficha de producto: galería, color y talla', 'Product page: gallery, colour and size'],
