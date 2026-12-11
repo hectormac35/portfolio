@@ -102,6 +102,9 @@
       ['moncayo-catalogo', 'Catálogo con filtros que viven en la URL', 'Catalogue with filters kept in the URL'],
       ['moncayo-ficha', 'Ficha de producto: galería, color y talla', 'Product page: gallery, colour and size'],
       ['moncayo-carrito', 'Carrito lateral con subtotal', 'Slide-out cart with subtotal'],
+      ['moncayo-registro', 'Crear cuenta: validación igual que el backend y aviso del modo demo', 'Sign-up: same validation as the backend and a demo-mode notice'],
+      ['moncayo-checkout', 'Checkout: datos de envío validados y resumen del pedido', 'Checkout: validated shipping details and order summary'],
+      ['moncayo-confirmacion', 'Pedido confirmado con el importe calculado en el servidor', 'Order confirmed with the amount calculated on the server'],
       ['moncayo-404', 'Página 404 con la dirección de arte de la marca', '404 page with the brand\'s art direction'],
       ['moncayo-movil', 'Vista en el móvil', 'Mobile view']
     ],
