@@ -163,8 +163,8 @@
                 data-en="<strong>Scroll effects</strong> with GSAP and Lenis: layered mountain parallax scene, a product strip that moves sideways as you scroll and elements that reveal on entry; respects “reduce motion”."><strong>Efectos de scroll</strong> con GSAP y Lenis: escena de montaña por capas en parallax, franja de productos que avanza en horizontal y elementos que aparecen al llegar; respeta «reducir movimiento».</li>
             <li data-es="<strong>Identidad de marca propia</strong>: logotipo de curvas de nivel, paleta y tipografías en un sistema de diseño con Tailwind CSS 4, y dirección de arte de las fotos de campaña y de producto."
                 data-en="<strong>Own brand identity</strong>: contour-line logo, palette and typography in a Tailwind CSS 4 design system, plus art direction for the campaign and product photos."><strong>Identidad de marca propia</strong>: logotipo de curvas de nivel, paleta y tipografías en un sistema de diseño con Tailwind CSS 4, y dirección de arte de las fotos de campaña y de producto.</li>
-            <li data-es="<strong>Cuenta y checkout completos</strong>: registro e inicio de sesión con JWT de NexusCommerce guardados <strong>cifrados en una cookie httpOnly</strong> (patrón BFF), renovación automática del token en el proxy de Next.js y pedidos cuyo precio calcula siempre el servidor."
-                data-en="<strong>Full account and checkout</strong>: sign-up and login with NexusCommerce JWTs stored <strong>encrypted in an httpOnly cookie</strong> (BFF pattern), automatic token renewal in the Next.js proxy, and orders whose price is always calculated on the server."><strong>Cuenta y checkout completos</strong>: registro e inicio de sesión con JWT de NexusCommerce guardados <strong>cifrados en una cookie httpOnly</strong> (patrón BFF), renovación automática del token en el proxy de Next.js y pedidos cuyo precio calcula siempre el servidor.</li>
+            <li data-es="<strong>Cuenta y checkout contra una API real</strong> (NexusCommerce en Render + Neon): registro e inicio de sesión con JWT guardados <strong>cifrados en una cookie httpOnly</strong> (patrón BFF), renovación automática del token en el proxy de Next.js y pedidos cuyo precio calcula siempre el servidor."
+                data-en="<strong>Account and checkout against a real API</strong> (NexusCommerce on Render + Neon): sign-up and login with JWTs stored <strong>encrypted in an httpOnly cookie</strong> (BFF pattern), automatic token renewal in the Next.js proxy, and orders whose price is always calculated on the server."><strong>Cuenta y checkout contra una API real</strong> (NexusCommerce en Render + Neon): registro e inicio de sesión con JWT guardados <strong>cifrados en una cookie httpOnly</strong> (patrón BFF), renovación automática del token en el proxy de Next.js y pedidos cuyo precio calcula siempre el servidor.</li>
             <li data-es="<strong>68 pruebas</strong>: 41 unitarias con Vitest y 27 de extremo a extremo con Playwright en escritorio y móvil (compra completa, precio manipulado, accesibilidad con axe), en GitHub Actions en cada cambio."
                 data-en="<strong>68 tests</strong>: 41 unit tests with Vitest and 27 end-to-end tests with Playwright on desktop and mobile (full purchase, tampered price, accessibility with axe), run on GitHub Actions on every change."><strong>68 pruebas</strong>: 41 unitarias con Vitest y 27 de extremo a extremo con Playwright en escritorio y móvil (compra completa, precio manipulado, accesibilidad con axe), en GitHub Actions en cada cambio.</li>
           </ul>
@@ -193,11 +193,13 @@
         <div class="project-body">
           <p class="project-kicker" data-es="Proyecto destacado · .NET · Microservicios" data-en="Featured project · .NET · Microservices">Proyecto destacado · .NET · Microservicios</p>
           <h3 data-es="NexusCommerce · Plataforma de microservicios" data-en="NexusCommerce · Microservices platform">NexusCommerce · Plataforma de microservicios</h3>
-          <p data-es="Plataforma de comercio con microservicios independientes (identidad, catálogo, pedidos y notificaciones) detrás de un API Gateway, comunicados por eventos y desplegados en Kubernetes con trazabilidad de extremo a extremo."
-             data-en="Commerce platform made of independent microservices (identity, catalogue, orders and notifications) behind an API Gateway, communicating through events and deployed to Kubernetes with end-to-end tracing.">
-            Plataforma de comercio con microservicios independientes (identidad, catálogo, pedidos y notificaciones) detrás de un API Gateway, comunicados por eventos y desplegados en Kubernetes con trazabilidad de extremo a extremo.
+          <p data-es="Plataforma de comercio con microservicios independientes (identidad, catálogo, pedidos y notificaciones) detrás de un API Gateway, comunicados por eventos y desplegados en Kubernetes con trazabilidad de extremo a extremo. Está en producción como la API real de la tienda Moncayo Outdoor."
+             data-en="Commerce platform made of independent microservices (identity, catalogue, orders and notifications) behind an API Gateway, communicating through events and deployed to Kubernetes with end-to-end tracing. It runs in production as the real API of the Moncayo Outdoor store.">
+            Plataforma de comercio con microservicios independientes (identidad, catálogo, pedidos y notificaciones) detrás de un API Gateway, comunicados por eventos y desplegados en Kubernetes con trazabilidad de extremo a extremo. Está en producción como la API real de la tienda Moncayo Outdoor.
           </p>
           <ul class="highlights">
+            <li data-es="<strong>En producción</strong>: gateway, catálogo, identidad y pedidos en <strong>Render</strong> con Docker e infraestructura como código (<code>render.yaml</code>), y PostgreSQL en <strong>Neon</strong>. Registra usuarios y guarda los pedidos de la tienda Moncayo Outdoor."
+                data-en="<strong>In production</strong>: gateway, catalogue, identity and orders on <strong>Render</strong> with Docker and infrastructure as code (<code>render.yaml</code>), plus PostgreSQL on <strong>Neon</strong>. It signs up users and stores the orders of the Moncayo Outdoor store."><strong>En producción</strong>: gateway, catálogo, identidad y pedidos en <strong>Render</strong> con Docker e infraestructura como código (<code>render.yaml</code>), y PostgreSQL en <strong>Neon</strong>. Registra usuarios y guarda los pedidos de la tienda Moncayo Outdoor.</li>
             <li data-es="<strong>Clean Architecture + CQRS</strong> con MediatR y una base de datos PostgreSQL por servicio."
                 data-en="<strong>Clean Architecture + CQRS</strong> with MediatR and one PostgreSQL database per service."><strong>Clean Architecture + CQRS</strong> con MediatR y una base de datos PostgreSQL por servicio.</li>
             <li data-es="<strong>RabbitMQ</strong> con <strong>Transactional Outbox</strong> para que ningún evento se pierda."
@@ -210,15 +212,16 @@
                 data-en="<strong>React + TypeScript</strong> panel: sign-up, role-protected routes, catalogue, orders, users and platform health.">Panel en <strong>React + TypeScript</strong>: registro, rutas protegidas por rol, catálogo, pedidos, usuarios y salud de la plataforma.</li>
           </ul>
           <div class="stats">
-            <span><strong>85+</strong> <span data-es="tests" data-en="tests">tests</span></span>
+            <span><strong>147</strong> <span data-es="tests" data-en="tests">tests</span></span>
             <span><strong>CI</strong> GitHub Actions</span>
             <span><strong>5</strong> <span data-es="servicios" data-en="services">servicios</span></span>
           </div>
           <ul class="tags" aria-label="Tecnologías">
-            <li>ASP.NET Core 10</li><li>C#</li><li>EF Core</li><li>PostgreSQL</li><li>RabbitMQ</li><li>Docker</li><li>Kubernetes</li><li>OpenTelemetry</li><li>Jaeger</li><li>React</li>
+            <li>ASP.NET Core 10</li><li>C#</li><li>EF Core</li><li>PostgreSQL</li><li>RabbitMQ</li><li>Docker</li><li>Kubernetes</li><li>Render</li><li>Neon</li><li>OpenTelemetry</li><li>Jaeger</li><li>React</li>
           </ul>
           <div class="project-actions">
-            <a class="btn btn-sm" href="https://github.com/hectormac35/NexusCommerce" target="_blank" rel="noopener" data-es="Ver código" data-en="View code">Ver código</a>
+            <a class="btn btn-sm" href="https://moncayo-outdoor.vercel.app" target="_blank" rel="noopener" data-es="Probar en la tienda" data-en="Try it in the store">Probar en la tienda</a>
+            <a class="btn btn-sm btn-outline" href="https://github.com/hectormac35/NexusCommerce" target="_blank" rel="noopener" data-es="Ver código" data-en="View code">Ver código</a>
             <button class="btn btn-sm btn-outline" type="button" data-gallery="nexus" data-es="Ver imágenes" data-en="Images">Ver imágenes</button>
           </div>
         </div>
